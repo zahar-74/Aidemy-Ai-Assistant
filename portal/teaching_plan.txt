@@ -1,53 +1,62 @@
-### Week 1: Introduction to Algebra
+# Year 5 Mathematics: Geometry - 3-Week Teaching Plan
 
-*   **Curriculum Outcome:** Understanding variables and expressions
-*   **School Curriculum:**
-    *   Define variables and constants.
-    *   Translate word phrases into algebraic expressions.
-    *   Evaluate algebraic expressions by substitution.
-*   **Activities:**
-    *   Interactive session: What is Algebra?
-    *   Practice: Translating phrases to algebraic expressions.
-    *   Group activity: Evaluating expressions with given values.
-*   **Book Recommendation:**
-    *   Title: Algebra 1 for Dummies
-    *   Description: Chapter 1 - Variables and Expressions
-*   **Online Resources:**
-    *   Khan Academy: Introduction to Algebra
-    *   [https://www.khanacademy.org/math/algebra/introduction-to-algebra](https://www.khanacademy.org/math/algebra/introduction-to-algebra)
+## Week 1: Introduction to Shapes and Angles
 
-### Week 2: Simplifying Algebraic Expressions
+### Day 1: 2D Shapes
+- Identify regular and irregular polygons
+- Learn properties of triangles, quadrilaterals, pentagons, hexagons
 
-*   **Curriculum Outcome:** Simplifying expressions by combining like terms
-*   **School Curriculum:**
-    *   Identify like terms in algebraic expressions.
-    *   Combine like terms to simplify expressions.
-    *   Apply the distributive property to simplify expressions.
-*   **Activities:**
-    *   Demonstration: Combining like terms with visual aids.
-    *   Practice: Simplifying expressions using the distributive property.
-    *   Group activity: Simplifying complex algebraic expressions.
-*   **Book Recommendation:**
-    *   Title: Algebra 1 for Dummies
-    *   Description: Chapter 3 - Simplifying Expressions
-*   **Online Resources:**
-    *   IXL: Simplify algebraic expressions
-    *   [https://www.ixl.com/math/grade-7/simplify-algebraic-expressions](https://www.ixl.com/math/grade-7/simplify-algebraic-expressions)
+### Day 2: 3D Shapes
+- Identify cubes, cuboids, pyramids, spheres, cylinders
+- Count faces, edges, vertices
 
-### Week 3: Solving One-Step Equations
+### Day 3: Nets of 3D Shapes
+- Understand what nets are
+- Create nets for cubes and pyramids
 
-*   **Curriculum Outcome:** Solving one-step equations using inverse operations
-*   **School Curriculum:**
-    *   Understand the concept of equality.
-    *   Solve one-step equations using addition, subtraction, multiplication, or division.
-    *   Check solutions to equations.
-*   **Activities:**
-    *   Interactive session: The concept of equality and inverse operations.
-    *   Practice: Solving one-step equations.
-    *   Group activity: Creating and solving one-step equations.
-*   **Book Recommendation:**
-    *   Title: Algebra 1 for Dummies
-    *   Description: Chapter 4 - Solving Equations
-*   **Online Resources:**
-    *   Mathway: Equation Solver
-    *   [https://www.mathway.com/Algebra](https://www.mathway.com/Algebra)
+### Day 4: Types of Angles
+- Acute (less than 90°)
+- Right (90°)
+- Obtuse (between 90° and 180°)
+
+### Day 5: Measuring Angles
+- Using a protractor
+- Drawing angles accurately
+
+## Week 2: Advanced Angles and Perimeter
+
+### Day 6: Angles on a Straight Line
+- Angles on a straight line sum to 180°
+
+### Day 7: Angles Around a Point
+- Angles around a point sum to 360°
+
+### Day 8: Perimeter of Rectilinear Shapes
+- Calculate perimeter by adding side lengths
+
+### Day 9: Perimeter of Composite Shapes
+- Find missing side lengths
+- Calculate perimeter of complex shapes
+
+### Day 10: Introduction to Area
+- Area of rectangles (length × width)
+
+## Week 3: Area, Volume, and Coordinates
+
+### Day 11: Area of Irregular Shapes
+- Estimate area using grid paper
+
+### Day 12: Introduction to Volume
+- Volume as space inside 3D objects
+- Count unit cubes
+
+### Day 13: Volume of Rectangular Prisms
+- Formula: length × width × height
+
+### Day 14: Coordinate Plane
+- Plot points in first quadrant
+- Read coordinates
+
+### Day 15: Transformations
+- Reflection (flipping)
+- Translation (sliding)

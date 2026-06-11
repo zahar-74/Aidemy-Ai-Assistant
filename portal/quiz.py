@@ -10,10 +10,32 @@ class QuizQuestion(BaseModel):
     options: list[str] = Field(description="List of options", min_items=4, max_items=4)
     answer: str = Field(description="The correct answer letter (A, B, C, or D)")
 
-
 # ENV SETUP
-project_id = os.environ.get("GOOGLE_CLOUD_PROJECT")  # Get project ID from env
+project_id = os.environ.get("GOOGLE_CLOUD_PROJECT")
 
-
-
-
+def generate_quiz_question(file_name: str, difficulty: str, region: str):
+    """Generates a single multiple-choice quiz question using the LLM."""
+    
+    print(f"region: {region}")
+    llm = VertexAI(model_name="gemini-2.5-flash", location=region)
+    
+    plan = None
+    # load the file using file_name and read content into string called plan
+    with open(file_name, 'r') as f:
+        plan = f.read()
+    
+    parser = JsonOutputParser(pydantic_object=QuizQuestion)
+    
+    instruction = f"You'll provide one question with difficulty level of {difficulty}, 4 options as multiple choices and provide the answers. The quiz needs to be related to the teaching plan {plan}"
+    
+    prompt = PromptTemplate(
+        template="Generate a single multiple-choice quiz question\n {format_instructions}\n {instruction}\n",
+        input_variables=["instruction"],
+        partial_variables={"format_instructions": parser.get_format_instructions()},
+    )
+    
+    chain = prompt | llm | parser
+    response = chain.invoke({"instruction": instruction})
+    
+    print(f"{response}")
+    return response

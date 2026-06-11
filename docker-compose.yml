@@ -1,0 +1,44 @@
+version: '3'
+services:
+  postgres:
+    image: postgres:14
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234qwer
+      POSTGRES_DB: aidemy_db
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+  planner:
+    build: ./planner
+    ports:
+      - "8080:8080"
+    environment:
+      GOOGLE_CLOUD_PROJECT: sharp-arcanum-494314-v8
+      GOOGLE_CLOUD_REGION: us-central1
+      INSTANCE_NAME: aidemy
+      DB_USER: postgres
+      DB_PASS: 1234qwer
+      DB_NAME: aidemy_db
+      DB_HOST: postgres
+      PORT: 8080
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+  portal:
+    build: ./portal
+    ports:
+      - "8081:8081"
+    environment:
+      GOOGLE_CLOUD_PROJECT: sharp-arcanum-494314-v8
+      GOOGLE_CLOUD_REGION: us-central1
+      DB_USER: postgres
+      DB_PASS: 1234qwer
+      DB_NAME: aidemy_db
+      DB_HOST: postgres
+      PORT: 8081
+    depends_on:
+      - postgres
+    restart: unless-stopped
